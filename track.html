@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0F141E">
+  <title>متابعة الحجز | LOMA</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body{min-height:100vh;background:var(--dark);color:var(--bone)}
+    .track-wrap{min-height:100vh;display:grid;place-items:center;padding:30px 18px}
+    .track-card{width:min(100%,620px);background:var(--bone);color:var(--ink);padding:clamp(25px,5vw,55px);box-shadow:0 30px 90px #0005}
+    .track-card h1{font:900 clamp(34px,6vw,58px)/1 Archivo,Cairo,sans-serif;margin:15px 0}
+    .track-number{font:900 clamp(70px,14vw,110px)/1 Archivo,sans-serif;color:var(--brass);margin:25px 0 10px}
+    .track-status{display:inline-block;padding:9px 14px;background:#e6dfd2;color:var(--ink);font-weight:700}
+    .track-meta{border-top:1px solid #d5d0c8;margin-top:25px;padding-top:20px;display:grid;gap:13px}
+    .track-meta div{display:flex;justify-content:space-between;gap:20px}
+    .track-meta span{color:#6a6b70}.track-meta strong{text-align:left}
+    .track-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+    .track-note{font-size:12px;line-height:1.8;color:#777;margin-top:20px}
+    .error{color:#8b332b}
+    .track-cancel-wrap{margin-top:24px;padding-top:20px;border-top:1px solid #d5d0c8}
+    .cancel-btn{background:#8b332b;color:#fff;border:0}
+    .cancel-btn:hover{background:#70271f}
+    .cancel-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+    .track-cancel-note,.track-feedback{font-size:12px;line-height:1.8;color:#777;margin:10px 0 0}
+    .track-feedback:empty{display:none}
+    .track-actions button:disabled{opacity:.6;cursor:wait}
+  </style>
+</head>
+<body>
+  <main class="track-wrap">
+    <section class="track-card">
+      <a class="wordmark" href="index.html">LOMA <span>BARBERSHOP</span></a>
+      <span class="eyebrow">متابعة حجزك</span>
+      <h1>دورك في LOMA</h1>
+      <div id="trackContent"><p>جاري تحميل حالة الحجز...</p></div>
+      <div class="track-actions"><a class="btn ink-btn" href="index.html">العودة للموقع</a><button class="btn brass-btn" id="refreshBtn" type="button">تحديث الحالة</button></div>
+      <p class="track-note">احتفظ بالرابط الخاص ده؛ أي شخص يمتلكه يمكنه الاطلاع على حالة الحجز. لا تشاركه علنًا.</p>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="track.js"></script>
+</body>
+</html>

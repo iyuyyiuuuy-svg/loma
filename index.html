@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F141E">
+  <title>LOMA | صالون حلاقة رجالي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800;900&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&family=DM+Mono:wght@400;500&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" id="nav">
+    <div class="nav-left">
+      <button class="burger" id="burger" aria-label="فتح القائمة"><i></i><i></i><i></i></button>
+      <a class="nav-book" href="#booking">احجز موعدك</a>
+    </div>
+    <a class="wordmark" href="#top">LOMA <span>BARBERSHOP</span></a>
+  </nav>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <a href="#story">حكايتنا</a><a href="#services">خدماتنا</a><a href="#prices">الأسعار</a><a href="#booking">احجز الآن</a>
+    <p>LOMA BARBERSHOP · صان الحجر</p>
+  </div>
+
+  <main id="top">
+    <section class="hero-track" id="heroTrack">
+      <div class="hero-stage">
+        <div class="hero-poster"></div>
+        <video class="walk-video" id="walkVideo" muted playsinline preload="auto">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261216_084447_3bbaa061-ffaa-47af-b573-8e48391b3571.mp4" type="video/mp4">
+        </video>
+        <video class="idle-video" id="idleVideo" muted playsinline loop preload="auto">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261216_084449_c9b2a33a-5a71-44e2-b94c-ac8a12eb23c4.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="scroll-cue" id="scrollCue"><span>SCROLL TO STEP INSIDE</span><b>⌄</b></div>
+        <div class="hero-payoff" id="payoff">
+          <div class="serif-line">كرسيّك جاهز.</div>
+          <div class="hero-actions">
+            <a class="btn brass-btn" href="#booking">احجز الآن</a>
+            <a class="btn ghost-btn" href="#prices">الأسعار</a>
+            <a class="btn ghost-btn" href="#story">حكايتنا</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="paper-sheet">
+      <section class="story section" id="story">
+        <div class="story-copy reveal">
+          <div class="eyebrow">حكايتنا</div>
+          <h1>فنّ الحلاقة،<br>بروح مختلفة.</h1>
+          <p>في LOMA، التفاصيل الصغيرة هي اللي بتصنع الفرق. خبرة صلاح، اهتمام حقيقي، وخدمة متقنة في كل زيارة. مكان معمول علشان تاخد وقتك وتطلع بأفضل إطلالة.</p>
+          <a class="btn ink-btn" href="#booking">احجز مكانك</a>
+        </div>
+        <div class="story-image reveal">
+          <img src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261216_071326_00ec99b9-b53f-4f94-a50b-c5d0f9f9551e.png&w=1120&q=85" alt="تفاصيل الحلاقة في LOMA">
+          <video muted playsinline loop autoplay><source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20261216_071431_af41ba8e-788d-4ad6-a33a-8429b27a69e9.mp4" type="video/mp4"></video>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading reveal"><span class="eyebrow">اختار خدمتك</span><h2>خدماتنا</h2></div>
+        <div class="service-grid">
+          <article class="service-card reveal"><div class="service-photo photo-one"></div><h3>حلاقة شعر</h3><p>قصة متقنة بتفاصيل تناسبك.</p></article>
+          <article class="service-card reveal"><div class="service-photo photo-two"></div><h3>حلاقة ذقن</h3><p>تحديد وتهذيب باهتمام.</p></article>
+          <article class="service-card reveal"><div class="service-photo photo-three"></div><h3>شعر وذقن</h3><p>إطلالة متكاملة من أولها لآخرها.</p></article>
+          <article class="service-card reveal"><div class="service-photo photo-four"></div><h3>قصة مميزة</h3><p>ستايل خاص ولمسة مختلفة.</p></article>
+        </div>
+      </section>
+
+      <section class="prices section" id="prices">
+        <div class="price-head reveal"><div><span class="eyebrow">قائمة الخدمات</span><h2>أسعار واضحة.<br>خدمة تستاهل.</h2></div><a class="btn ink-btn" href="#booking">احجز الآن</a></div>
+        <div class="price-list reveal" id="priceList">
+          <div class="price-row"><span>حلاقة شعر</span><strong>100 ج.م</strong></div>
+          <div class="price-row"><span>حلاقة ذقن</span><strong>60 ج.م</strong></div>
+          <div class="price-row"><span>شعر وذقن</span><strong>140 ج.م</strong></div>
+          <div class="price-row"><span>قصة مميزة</span><strong>120 ج.م</strong></div>
+          <p class="price-note">الأسعار قابلة للتحديث من إدارة الصالون.</p>
+        </div>
+      </section>
+
+      <section class="booking section" id="booking">
+        <div class="booking-intro reveal"><span class="eyebrow">موعدك يبدأ من هنا</span><h2>احجز كرسيّك<br>في LOMA.</h2><p>اختار الخدمة وسيتم تخصيص رقم دور لك تقدر تتابعه في أي وقت.</p><div class="contact-line">الشرقية · صان الحجر<br>يوميًا من 10 صباحًا حتى 4 فجرًا<br><a href="tel:01043054566">01043054566</a></div></div>
+        <form class="booking-form reveal" id="bookingForm">
+          <label>الاسم<input name="name" required maxlength="80" placeholder="اكتب اسمك"></label>
+          <label>رقم الهاتف<input name="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></label>
+          <label>الخدمة<select name="service" id="serviceSelect" required><option value="">اختر الخدمة</option><option value="haircut">حلاقة شعر</option><option value="beard">حلاقة ذقن</option><option value="combo">شعر وذقن</option><option value="special">قصة مميزة</option></select></label>
+          <button class="btn brass-btn submit-btn" type="submit">تأكيد الحجز</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </section>
+
+      <footer><a class="wordmark footer-mark" href="#top">LOMA <span>BARBERSHOP</span></a><span>صلاح · صان الحجر · الشرقية</span><a href="tel:01043054566">01043054566</a></footer>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
